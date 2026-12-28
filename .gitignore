@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Personal data and generated files
+*.ods
+*.xlsx
+*.pdf
+line_map.json
+verizon_statements/

@@ -1,0 +1,39 @@
+{
+  "payback_person": "Person A",
+  "payback_lines": [
+    7.63,
+    30.55
+  ],
+  "lines": {
+    "555-010-0001": {
+      "label": "Person A (1st line)",
+      "person": "Person A",
+      "color": "#fff5ce",
+      "shared": true
+    },
+    "555-010-0002": {
+      "label": "Person A (2nd line)",
+      "person": "Person A",
+      "color": "#fff5ce",
+      "shared": true
+    },
+    "555-010-0003": {
+      "label": "Person B",
+      "person": "Person B",
+      "color": "#afd095",
+      "shared": true
+    },
+    "555-010-0004": {
+      "label": "Person C",
+      "person": "Person C",
+      "color": "#cccccc",
+      "shared": true
+    },
+    "555-010-0005": {
+      "label": "Person D (extra line)",
+      "person": "Person D",
+      "color": "#ffffa6",
+      "shared": false
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verizon-tracker"
+version = "0.3.0"
+description = "Download Verizon PDF bill statements and update Verizon_PlanCost.ods"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pypdf>=5",
+    "odfpy>=1.4",
+    "playwright>=1.49",
+    "platformdirs>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+verizon-tracker = "verizon_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
