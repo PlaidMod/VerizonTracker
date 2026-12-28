@@ -26,20 +26,13 @@ If neither Chrome nor Edge is installed, run this once:
 .venv\Scripts\playwright install chromium
 ```
 
-## Configure your lines
+## Line mapping
 
-Copy `line_map.example.json` to:
-
-```cmd
-mkdir "%LOCALAPPDATA%\verizon-tracker"
-copy line_map.example.json "%LOCALAPPDATA%\verizon-tracker\line_map.json"
-```
-
-Edit `%LOCALAPPDATA%\verizon-tracker\line_map.json` with your real phone numbers, labels,
-person groupings, colors, constant payback amounts, and `"shared": true` / `false` flags.
+`line_map.json` in the repo folder is used automatically. Edit it if you need to change a line's
+label, person grouping, color, constant payback amounts, or `"shared": true` / `false` flags.
 Lines with `"shared": false` are excluded from the payback and military discount split.
 
-You can also keep the file anywhere else and pass `--map "C:\path\to\line_map.json"`.
+You can also keep a separate file anywhere else and pass `--map "C:\path\to\line_map.json"`.
 
 ## Run manually (Windows `cmd`)
 

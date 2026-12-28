@@ -91,6 +91,9 @@ class LineMap:
 
 
 def default_map_path() -> Path:
+    repo_map = Path(__file__).resolve().parents[2] / "line_map.json"
+    if repo_map.exists():
+        return repo_map
     return Path(platformdirs.user_config_dir("verizon-tracker", appauthor=False)) / "line_map.json"
 
 

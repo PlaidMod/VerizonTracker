@@ -1,0 +1,69 @@
+{
+  "payback_person": "Danny",
+  "payback_lines": [
+    7.63,
+    30.55
+  ],
+  "lines": {
+    "832-350-9210": {
+      "label": "Danny (1st line)",
+      "person": "Danny",
+      "color": "#fff5ce",
+      "shared": true
+    },
+    "832-918-9949": {
+      "label": "Danny (2nd line)",
+      "person": "Danny",
+      "color": "#fff5ce",
+      "shared": true
+    },
+    "737-333-1157": {
+      "label": "Mayuran",
+      "person": "Mayuran",
+      "color": "#afd095",
+      "shared": true
+    },
+    "281-216-8081": {
+      "label": "Praveen",
+      "person": "Praveen",
+      "color": "#cccccc",
+      "shared": true
+    },
+    "775-657-1304": {
+      "label": "Sanjeevan (1st line)",
+      "person": "Sanjeevan",
+      "color": "#ffffa6",
+      "shared": true
+    },
+    "346-342-8253": {
+      "label": "Sanjeevan (2nd line)",
+      "person": "Sanjeevan",
+      "color": "#ffffa6",
+      "shared": true
+    },
+    "713-823-5551": {
+      "label": "Sanjeevan (3rd line)",
+      "person": "Sanjeevan",
+      "color": "#ffffa6",
+      "shared": false
+    },
+    "775-720-9486": {
+      "label": "Siva (1st line)",
+      "person": "Siva",
+      "color": "#b4c7dc",
+      "shared": true
+    },
+    "775-762-3450": {
+      "label": "Siva (2nd line)",
+      "person": "Siva",
+      "color": "#b4c7dc",
+      "shared": true
+    },
+    "346-730-8862": {
+      "label": "Siva (3rd line)",
+      "person": "Siva",
+      "color": "#b4c7dc",
+      "shared": false
+    }
+  }
+}
